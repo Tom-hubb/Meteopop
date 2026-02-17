@@ -80,9 +80,16 @@ button {
     transition: transform 0.2s, background-color 0.2s;
 }
 
+button a {
+    color: inherit;          
+    text-decoration: none;   
+    display: inline-block;   
+    width: 100%;
+    height: 100%;
+}
+
 button:hover {
     background-color: #fd7301;
-    transform: scale(1.05);
 }
 
 /* Artistes */
