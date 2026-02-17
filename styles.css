@@ -1,4 +1,4 @@
-/* 1. RÉGLAGES GÉNÉRAUX */
+/* RÉGLAGES GÉNÉRAUX */
 * {
     margin: 0;
     padding: 0;
@@ -12,7 +12,7 @@ body {
     color: #3d106d;
 }
 
-/* 2. NAVIGATION */
+/* Navigation */
 header {
     background-color: #3d106d;
     padding: 1rem 5%;
@@ -45,10 +45,10 @@ nav ul li a {
 }
 
 nav ul li a:hover {
-    color: #fd7301; /* Orange Meteopop */
+    color: #fd7301;
 }
 
-/* 3. SECTION PRÉSENTATION & VIDÉO */
+/* SECTION Présentation et Vidéo */
 #presentation {
     text-align: center;
     padding: 50px 10%;
@@ -85,7 +85,7 @@ button:hover {
     transform: scale(1.05);
 }
 
-/* 4. GRILLE DES ARTISTES */
+/* Artistes */
 #programmation {
     padding: 50px 5%;
 }
@@ -97,7 +97,6 @@ button:hover {
 
 .artist-grid {
     display: grid;
-    /* Crée 3 colonnes de taille égale */
     grid-template-columns: repeat(3, 1fr); 
     gap: 30px;
 }
@@ -117,27 +116,49 @@ button:hover {
 .artiste-card img {
     width: 100%;
     height: 250px;
-    object-fit: cover; /* Coupe l'image pour qu'elle remplisse le cadre sans se déformer */
+    object-fit: cover;
     border-radius: 10px;
     margin-bottom: 15px;
 }
 
-/* 5. INFOS PRATIQUES */
+/* Infos Pratiques */
+
 #infos {
     padding: 50px 10%;
-    background-color: #3d106d;
-    color: white;
+    background-color: #ffffff; /* Fond blanc pour que les bordures violettes ressortent */
+    text-align: center; /* Centre le titre h2 */
+}
+
+#infos h2 {
+    color: #3d106d;
+    margin-bottom: 30px;
 }
 
 .info-content ul {
     list-style: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
 }
 
 .info-content li {
-    margin-bottom: 20px;
+    border: solid #3d106d;
+    border-radius: 25px;
+    padding: 20px 30px;
+    width: 100%;
+    max-width: 800px;
+    color: #3d106d;
+    line-height: 1.5;
 }
 
-/* 6. FOOTER */
+.info-content li strong {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 1.2rem;
+}
+
+/* Footer */
 footer {
     text-align: center;
     padding: 40px;
@@ -149,7 +170,7 @@ footer a {
     color: #fd7301;
 }
 
-/* 7. RESPONSIVE (POUR MOBILE) */
+/* Responsive */
 @media (max-width: 768px) {
     .artist-grid {
         grid-template-columns: repeat(1, 1fr); /* 1 seule colonne sur mobile */
@@ -162,4 +183,136 @@ footer a {
     nav ul {
         margin-top: 15px;
     }
+}
+
+/* Style pour la section Contact */
+#contact-section {
+    padding: 50px 10%;
+    text-align: center;
+}
+
+.contact-form {
+    max-width: 600px;
+    margin: 30px auto; 
+    text-align: left;  
+    background-color: #f9f9f9;
+    padding: 30px;
+    border-radius: 15px;
+    border: 2px solid #3d106d;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #3d106d;
+}
+
+.form-group input, 
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-family: inherit;
+}
+
+.btn-envoyer {
+    width: 100%;
+    background-color: #3d106d;
+    color: white;
+    padding: 15px;
+    border: none;
+    border-radius: 25px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.btn-envoyer:hover {
+    background-color: #fd7301;
+}
+
+/* Style pour la section Billeterie */
+#billeterie-section {
+    padding: 50px 10%;
+    text-align: center;
+}
+
+.table-container {
+    margin: 30px auto;
+    overflow-x: auto;
+    max-width: 1000px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 30px;
+    background-color: #f9f9f9;
+    border-radius: 15px;
+    overflow: hidden;
+    border: 2px solid #3d106d;
+}
+
+thead {
+    background-color: #3d106d;
+    color: white;
+}
+
+th, td {
+    padding: 20px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+tbody tr:hover {
+    background-color: #fdf2e9;
+}
+
+td:last-child {
+    font-weight: bold;
+    color: #fd7301;
+    vertical-align: middle;
+    text-align: center;
+}
+
+.action-billeterie {
+    margin-top: 20px;
+}
+
+td img {
+    width: 90px;
+    height: 90px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-right: 15px;
+    vertical-align: middle;
+}
+
+/* Style pour la section Programme */
+#programme-section {
+    padding: 50px 10%;
+    text-align: center;
+}
+
+td.pluie {
+    color: #3498db;    
+}
+
+td.tonnerre {
+    color: #8e44ad;  
+}
+
+td.soleil {
+    color: #f1c40f; 
 }
